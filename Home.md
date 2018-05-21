@@ -47,7 +47,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
-![Architecture](https://github.com/IBM/MAX-Image-Caption-Generator-Web-App/doc/source/images/architecture.jpg)
+![Architecture](doc/source/images/architecture.jpg)
 
 ## Flow
 

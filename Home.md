@@ -30,7 +30,7 @@ N/A
 
 # Video
 
-* TBD
+* TBA
 
 # Overview
 
@@ -51,13 +51,10 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 ## Flow
 
-1. Server initializes by sending default images to Model API and receiving caption data.
-2. Server starts Web UI with default images and caption data.
-3. User interacts with Web UI containing default images and caption data.
-4. User uploads image(s) to the Server via Web UI.
-5. Server sends image(s) to Model API and receives caption data.
-6. Server returns new caption data to Web UI.
-7. Web UI displays the new image(s) and caption data.
+1. Server sends default images to Model API and receives caption data.
+2. User interacts with Web UI containing default content and uploads image(s).
+3. Web UI requests caption data for image(s) from Server and updates content when data is returned.
+4. Server sends image(s) to Model API and receives caption data to return to Web UI.
 
 ## Included Components
 
@@ -86,7 +83,7 @@ Creative Commons Zero (CC0) license.
 
 # Blog
 
-* https://developer.ibm.com/code/?p=36454&preview=1&_ppp=120d5cfa04
+* TBA
 
 # Links
-* [Computer vision](https://en.wikipedia.org/wiki/Computer_vision): Read about computer vision on Wikipedia.
+* TBA

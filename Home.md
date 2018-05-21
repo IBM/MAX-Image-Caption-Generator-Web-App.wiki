@@ -3,6 +3,7 @@
 Use a deep learning model to filter images in a web application
 
 # Short Description
+[Needs Work]
 
 Use the Image Caption Generator model from the IBM Code Model Asset Exchange in a web application.
 
@@ -11,6 +12,7 @@ Use the Image Caption Generator model from the IBM Code Model Asset Exchange in 
 Artificial Intelligence
 
 # Introduction
+[Needs Work]
 
 Interacting with the input and output of machine learning models is a key part of a Data Scientist's job. With the growing amount of open-source models available to them, Data Scientists need fast and easy way to interact with their data to test and use these models.
 

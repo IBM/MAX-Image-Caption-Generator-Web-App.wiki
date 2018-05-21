@@ -1,10 +1,10 @@
 # Short Name
 
-Detect, track, and count cars in a video
+Use a deep learning model to filter images in a web application
 
 # Short Description
 
-Use auto-labeling to create a model from a video, then use the model to annotate a video
+Use the Image Caption Generator model from the IBM Code Model Asset Exchange in a web application.
 
 # Offering Type
 
@@ -12,11 +12,13 @@ Artificial Intelligence
 
 # Introduction
 
-Whether you are counting cars on a road or products on a conveyer belt, there are many use cases for computer vision with video. With video as input, auto-labeling can be used to create a better classifier with less manual effort. This Code Pattern shows you how to create and use a classifier to identify objects in motion and then track the objects and count them as they enter designated regions of interest. 
+Interacting with the input and output of machine learning models is a key part of a Data Scientist's job. With the growing amount of open-source models available to them, Data Scientists need fast and easy way to interact with their data to test and use these models.
+
+In this code pattern you set up a web app to visually interact with an open-source image caption generator model available on the IBM Model Asset Exchange (MAX). The web app provides an interactive ui backed by a lightweight python server using Tornado. The server takes in image files via the ui and sends them to a rest end point for the model, then displays the generated captions back to the ui. The model's rest endpoint is set up using the docker image provided on MAX. The web ui displays the generated captions for each image as well as an interactive word cloud to filter images based on their caption.
 
 # Author
 
-By Alex and ...
+By Alex Bozarth and Daniel Jalova
 
 # Code
 
@@ -32,32 +34,55 @@ N/A
 
 # Overview
 
-In this Code Pattern, we will create a video car counter using PowerAI Vision Video Data Platform, OpenCV and a Jupyter Notebook. We'll use a little manual labeling and a lot of auto-labeling to train an object classifier to recognize cars on a highway. We'll load another car video into a Jupyter Notebook where we'll process the individual frames and annotate the video.
+Every day 2.5 quintillion bytes of data are created, based on an IBM study. A lot of that data is unstructured data, such as large texts, audio recordings, and images. In order to do something useful with the data, we must first convert it to structured data.
 
-We'll use our deployed model for inference to detect cars on a sample of the frames at a regular interval. We'll use OpenCV to track the cars from frame to frame in between inference. In addition to counting the cars as they are detected, we'll also count them as they cross a "finish line" for each lane and show cars per second.
+In this Code Pattern we will use one of the models from the Model Asset Exchange (MAX), an exchange where developers can find and experiment with open source deep learning models. Specifically we will be using the Image Caption Generator to create a web application that will caption images and allow the user to filter through images based image content. The web application provides an interactive user interface backed by a lightweight python server using Tornado. The server takes in images via the UI and sends them to a REST end point for the model and displays the generated captions on the UI. The model's REST endpoint is set up using the docker image provided on MAX. The Web UI displays the generated captions for each image as well as an interactive word cloud to filter images based on their caption.
 
 When the reader has completed this Code Pattern, they will understand how to:
 
-* Goal 1
-* Goal 2
-* Goal 3
+* Build a Docker image of the Image Caption Generator MAX Model
+* Deploy a deep learning model with a REST endpoint
+* Generate captions for an image using the MAX Model's REST API
+* Run a web application that using the model's REST API
 
 # Flow
 
-![architecture](https://raw.githubusercontent.com/IBM/powerai-counting-cars/master/doc/source/images/architecture.png)
+![Architecture](doc/source/images/architecture.jpg)
 
-1. User interaction 1.
-2. User interaction 2.
-3. User interaction 3.
+## Flow
 
-# Included components
-* [Jupyter Notebook](http://jupyter.org/): An open source web application that allows you to create and share documents that contain live code, equations, visualizations, and explanatory text.
-* [OpenCV](https://opencv.org): Open source computer vision library.
-* [Nimbix Cloud Computing Platform](https://www.nimbix.net/): An HPC & Cloud Supercomputing platform enabling engineers, scientists & developers, to build, compute, analyze, and scale simulations in the cloud.
+1. Server initializes by sending default images to Model API and receiving caption data.
+2. Server starts Web UI with default images and caption data.
+3. User interacts with Web UI containing default images and caption data.
+4. User uploads image(s) to the Server via Web UI.
+5. Server sends image(s) to Model API and receives caption data.
+6. Server returns new caption data to Web UI.
+7. Web UI displays the new image(s) and caption data.
 
-# Featured technologies
-* [Artificial Intelligence](https://medium.com/ibm-data-science-experience): Artificial intelligence can be applied to disparate solution spaces to deliver disruptive technologies.
-* [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate your systems more effectively.
+## Included Components
+
+* [IBM Model Asset Exchange](https://developer.ibm.com/code/exchanges/models/): A place for developers to find and use
+free and open source deep learning models.
+* [Docker](https://www.docker.com): Docker is a tool designed to make it easier to create, deploy, and run applications
+by using containers.
+
+## Featured Technologies
+
+* [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate
+your systems more effectively.
+* [Bootstrap 3](https://getbootstrap.com): Bootstrap is a free and open-source front-end library for designing websites
+and web applications.
+* [D3.js](https://d3js.org): D3.js is a JavaScript library for manipulating documents based on data.
+* [d3-cloud](https://github.com/jasondavies/d3-cloud): A Wordle-inspired word cloud layout written in JavaScript.
+* [Featherlight](https://noelboss.github.io/featherlight/): Featherlight is a very lightweight jQuery lightbox plugin.
+* [Glyphicons](http://glyphicons.com): GLYPHICONS is a library of precisely prepared monochromatic icons and symbols,
+created with an emphasis to simplicity and easy orientation.
+* [Image Picker](http://rvera.github.io/image-picker/): Image Picker is a simple jQuery plugin that transforms a select
+element into a more user friendly graphical interface.
+* [JQuery](https://jquery.com): jQuery is a cross-platform JavaScript library designed to simplify the client-side
+scripting of HTML.
+* [Pexels](https://www.pexels.com): Pexels provides high quality and completely free stock photos licensed under the
+Creative Commons Zero (CC0) license.
 
 # Blog
 

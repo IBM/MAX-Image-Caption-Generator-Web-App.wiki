@@ -3,9 +3,8 @@
 Use a deep learning model to filter images in a web application
 
 # Short Description
-[Needs Work]
 
-Use the Image Caption Generator model from the IBM Code Model Asset Exchange in a web application.
+Use an open-source image caption generator deep learning model to filter images based on their content in a web application.
 
 # Offering Type
 
@@ -86,4 +85,5 @@ Creative Commons Zero (CC0) license.
 * TBA
 
 # Links
+
 * TBA

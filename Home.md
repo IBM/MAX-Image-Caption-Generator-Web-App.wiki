@@ -35,9 +35,22 @@ N/A
 
 # Overview
 
-Every day 2.5 quintillion bytes of data are created, based on an IBM study. A lot of that data is unstructured data, such as large texts, audio recordings, and images. In order to do something useful with the data, we must first convert it to structured data.
+Every day 2.5 quintillion bytes of data are created, based on an
+[IBM study](https://public.dhe.ibm.com/common/ssi/ecm/wr/en/wrl12345usen/watson-customer-engagement-watson-marketing-wr-other-papers-and-reports-wrl12345usen-20170719.pdf).
+A lot of that data is unstructured data, such as large texts, audio recordings, and images. In order to do something
+useful with the data, we must first convert it to structured data.
 
-In this Code Pattern we will use one of the models from the Model Asset Exchange (MAX), an exchange where developers can find and experiment with open source deep learning models. Specifically we will be using the Image Caption Generator to create a web application that will caption images and allow the user to filter through images based image content. The web application provides an interactive user interface backed by a lightweight python server using Tornado. The server takes in images via the UI and sends them to a REST end point for the model and displays the generated captions on the UI. The model's REST endpoint is set up using the docker image provided on MAX. The Web UI displays the generated captions for each image as well as an interactive word cloud to filter images based on their caption.
+In this Code Pattern we will use one of the models from the
+[Model Asset Exchange (MAX)](https://developer.ibm.com/code/exchanges/models/),
+an exchange where developers can find and experiment with open source deep learning
+models. Specifically we will be using the [Image Caption Generator](https://github.com/IBM/MAX-Image-Caption-Generator)
+to create a web application that will caption images and allow the user to filter through
+images based image content. The web application provides an interactive user interface
+backed by a lightweight python server using Tornado. The server takes in images via the
+UI and sends them to a REST end point for the model and displays the generated
+captions on the UI. The model's REST endpoint is set up using the docker image
+provided on MAX. The Web UI displays the generated captions for each image as well
+as an interactive word cloud to filter images based on their caption.
 
 When the reader has completed this Code Pattern, they will understand how to:
 

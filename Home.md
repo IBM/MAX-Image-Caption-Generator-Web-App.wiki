@@ -72,13 +72,27 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 * [IBM Model Asset Exchange](https://developer.ibm.com/code/exchanges/models/): A place for developers to find and use
 free and open source deep learning models.
-* [Docker](https://www.docker.com): Docker is a tool designed to make it easier to create, deploy, and run applications
-by using containers.
 
 ## Featured Technologies
 
 * [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate
 your systems more effectively.
+* [JQuery](https://jquery.com): jQuery is a cross-platform JavaScript library designed to simplify the client-side
+scripting of HTML.
+* [Docker](https://www.docker.com): Docker is a tool designed to make it easier to create, deploy, and run applications
+by using containers.
+
+# Blog
+
+* https://developer.ibm.com/code/?p=38261&preview=true
+
+# Links
+
+* [Model Asset eXchange (MAX)](https://developer.ibm.com/code/exchanges/models/)
+* [Center for Open-Source Data & AI Technologies (CODAIT)](https://developer.ibm.com/code/open/centers/codait/)
+* [MAX Announcement Blog](https://developer.ibm.com/code/2018/03/20/igniting-a-community-around-deep-learning-models-with-model-asset-exchange-max/)
+
+## Libraries
 * [Bootstrap 3](https://getbootstrap.com): Bootstrap is a free and open-source front-end library for designing websites
 and web applications.
 * [D3.js](https://d3js.org): D3.js is a JavaScript library for manipulating documents based on data.
@@ -88,15 +102,5 @@ and web applications.
 created with an emphasis to simplicity and easy orientation.
 * [Image Picker](http://rvera.github.io/image-picker/): Image Picker is a simple jQuery plugin that transforms a select
 element into a more user friendly graphical interface.
-* [JQuery](https://jquery.com): jQuery is a cross-platform JavaScript library designed to simplify the client-side
-scripting of HTML.
 * [Pexels](https://www.pexels.com): Pexels provides high quality and completely free stock photos licensed under the
 Creative Commons Zero (CC0) license.
-
-# Blog
-
-* TBA
-
-# Links
-
-* TBA

@@ -25,10 +25,6 @@ By Alex Bozarth and Daniel Jalova
 
 * https://github.com/IBM/MAX-Image-Caption-Generator-Web-App
 
-# Demo
-
-N/A
-
 # Video
 
 * TBA

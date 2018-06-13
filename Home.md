@@ -12,7 +12,7 @@ Artificial Intelligence
 
 # Introduction
 
-The introduction of the IBM Model Asset eXchange (MAX) has given data scientists and AI developers easy access to prebuilt machine learning models. This code pattern shows how simple it can be to create a web app that utilizes a MAX model. The web app uses the Image Caption Generator from MAX and creates a simple web ui that allows users to filter images based on their contents determined by the model. 
+The introduction of the IBM Model Asset eXchange (MAX) has given application developers without data science experience easy access to prebuilt machine learning models. This code pattern shows how simple it can be to create a web app that utilizes a MAX model. The web app uses the Image Caption Generator from MAX and creates a simple web UI that allows users to filter images based on the descriptions given by the model. 
 
 # Author
 

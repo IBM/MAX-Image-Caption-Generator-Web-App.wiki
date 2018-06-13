@@ -11,7 +11,7 @@ Use an open-source image caption generator deep learning model to filter images 
 Artificial Intelligence
 
 # Introduction
-[Needs Work]
+[Section In Progress - Needs Work]
 
 Interacting with the input and output of machine learning models is a key part of a Data Scientist's job. With the growing amount of open-source models available to them, Data Scientists need fast and easy way to interact with their data to test and use these models.
 
@@ -68,6 +68,8 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 * [IBM Model Asset Exchange](https://developer.ibm.com/code/exchanges/models/): A place for developers to find and use
 free and open source deep learning models.
+* [Docker](https://www.docker.com): Docker is a tool designed to make it easier to create, deploy, and run applications
+by using containers.
 
 ## Featured Technologies
 
@@ -75,8 +77,10 @@ free and open source deep learning models.
 your systems more effectively.
 * [JQuery](https://jquery.com): jQuery is a cross-platform JavaScript library designed to simplify the client-side
 scripting of HTML.
-* [Docker](https://www.docker.com): Docker is a tool designed to make it easier to create, deploy, and run applications
-by using containers.
+* [Bootstrap 3](https://getbootstrap.com): Bootstrap is a free and open-source front-end library for designing websites
+and web applications.
+* [Pexels](https://www.pexels.com): Pexels provides high quality and completely free stock photos licensed under the
+Creative Commons Zero (CC0) license.
 
 # Blog
 
@@ -88,9 +92,7 @@ by using containers.
 * [Center for Open-Source Data & AI Technologies (CODAIT)](https://developer.ibm.com/code/open/centers/codait/)
 * [MAX Announcement Blog](https://developer.ibm.com/code/2018/03/20/igniting-a-community-around-deep-learning-models-with-model-asset-exchange-max/)
 
-## Libraries
-* [Bootstrap 3](https://getbootstrap.com): Bootstrap is a free and open-source front-end library for designing websites
-and web applications.
+## Libraries used in this Code Pattern
 * [D3.js](https://d3js.org): D3.js is a JavaScript library for manipulating documents based on data.
 * [d3-cloud](https://github.com/jasondavies/d3-cloud): A Wordle-inspired word cloud layout written in JavaScript.
 * [Featherlight](https://noelboss.github.io/featherlight/): Featherlight is a very lightweight jQuery lightbox plugin.
@@ -98,5 +100,3 @@ and web applications.
 created with an emphasis to simplicity and easy orientation.
 * [Image Picker](http://rvera.github.io/image-picker/): Image Picker is a simple jQuery plugin that transforms a select
 element into a more user friendly graphical interface.
-* [Pexels](https://www.pexels.com): Pexels provides high quality and completely free stock photos licensed under the
-Creative Commons Zero (CC0) license.

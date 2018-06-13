@@ -1,6 +1,6 @@
 # Short Name
 
-Use a deep learning model to filter images in a web application
+Create a web app to interact with machine learning generated image captions
 
 # Short Description
 

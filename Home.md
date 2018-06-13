@@ -11,11 +11,8 @@ Use an open-source image caption generator deep learning model to filter images 
 Artificial Intelligence
 
 # Introduction
-[Section In Progress - Needs Work]
 
-Interacting with the input and output of machine learning models is a key part of a Data Scientist's job. With the growing amount of open-source models available to them, Data Scientists need fast and easy way to interact with their data to test and use these models.
-
-In this code pattern you set up a web app to visually interact with an open-source image caption generator model available on the IBM Model Asset Exchange (MAX). The web app provides an interactive ui backed by a lightweight python server using Tornado. The server takes in image files via the ui and sends them to a rest end point for the model, then displays the generated captions back to the ui. The model's rest endpoint is set up using the docker image provided on MAX. The web ui displays the generated captions for each image as well as an interactive word cloud to filter images based on their caption.
+The introduction of the IBM Model Asset eXchange (MAX) has given data scientists and AI developers easy access to prebuilt machine learning models. This code pattern shows how simple it can be to create a web app that utilizes a MAX model. The web app uses the Image Caption Generator from MAX and creates a simple web ui that allows users to filter images based on their contents determined by the model. 
 
 # Author
 

@@ -24,7 +24,7 @@ By Alex Bozarth and Daniel Jalova
 
 # Video
 
-* TBA
+* https://vimeo.com/274936527
 
 # Overview
 

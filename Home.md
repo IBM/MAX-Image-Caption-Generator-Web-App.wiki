@@ -81,7 +81,7 @@ Creative Commons Zero (CC0) license.
 
 # Blog
 
-* http://developer.ibm.com/code/?p=38261&preview=1&_ppp=a8d85847b7
+* http://developer.ibm.com/code/?p=38261&preview=1&_ppp=af9bc4beb2
 
 # Links
 

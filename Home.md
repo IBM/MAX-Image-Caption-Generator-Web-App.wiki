@@ -52,7 +52,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 * Generate captions for an image using the MAX Model's REST API
 * Run a web application that using the model's REST API
 
-![Architecture](https://github.com/IBM/MAX-Image-Caption-Generator-Web-App/raw/master/doc/source/images/architecture.jpg)
+![Architecture](https://github.com/IBM/MAX-Image-Caption-Generator-Web-App/raw/master/doc/source/images/architecture.png)
 
 ## Flow
 
